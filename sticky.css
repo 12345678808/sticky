@@ -1,0 +1,12 @@
+.b{
+    background-color: #f0f8ff;
+    background-size:50%;
+    text-align: center;
+}
+.sticky{
+    position: sticky;
+    top:0;
+    border:5px solid black;
+    text-align: center;
+    color:pink;
+}
